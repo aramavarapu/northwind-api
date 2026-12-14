@@ -1,0 +1,184 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Northwind API
+meta:
+  id: wrk_bb17e2dc9ff543b6b86ca16b19e34069
+  created: 1797020826155
+  modified: 1797020826155
+  description: ""
+collection:
+  - url: http://localhost:8080/api/products
+    name: GET all products
+    meta:
+      id: req_4ad011a2ae0e49339f0cbfaa62b62f8b
+      created: 1797020832726
+      modified: 1797020872532
+      isPrivate: false
+      description: ""
+      sortKey: -1797020832726
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/2
+    name: GET product 2
+    meta:
+      id: req_9dd8ac3a8b514babbeda52d5bc907027
+      created: 1797020879121
+      modified: 1797020916093
+      isPrivate: false
+      description: ""
+      sortKey: -1797020879121
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/99
+    name: GET product 99
+    meta:
+      id: req_d19abdc200424dc3bd31e9d55c1a9d59
+      created: 1797020967994
+      modified: 1797020981298
+      isPrivate: false
+      description: ""
+      sortKey: -1797020967994
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: "POST add product\t"
+    meta:
+      id: req_af45fbdeb1114535b031588ad1a585c5
+      created: 1797020996559
+      modified: 1797021083677
+      isPrivate: false
+      description: ""
+      sortKey: -1797020996559
+    method: POST
+    body:
+      mimeType: application/json
+      text: '{ "productName": "Mishi Kobe Niku", "unitPrice": 97.00 }'
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: GET all after POST
+    meta:
+      id: req_0173acfb0c794bec94c66d49acdf4841
+      created: 1797021084550
+      modified: 1797021131537
+      isPrivate: false
+      description: ""
+      sortKey: -1797021084550
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: Get All Products
+    meta:
+      id: req_46fe7464b4c748fd8f6d7c5e34cf0d33
+      created: 1797277525772
+      modified: 1797277734463
+      isPrivate: false
+      description: ""
+      sortKey: -1797277525772
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/2
+    name: Get Product 2
+    meta:
+      id: req_f96efc2cf2bb4b66a041098a3fb949ad
+      created: 1797277739775
+      modified: 1797277871923
+      isPrivate: false
+      description: ""
+      sortKey: -1797277739775
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/999
+    name: Get product by invalid ID
+    meta:
+      id: req_564a7b7a749246ed8138719ac4ab975d
+      created: 1797277897637
+      modified: 1797277943964
+      isPrivate: false
+      description: ""
+      sortKey: -1797277897637
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: Verify products after restart
+    meta:
+      id: req_346366573d96466490582afd09776fdc
+      created: 1797278536935
+      modified: 1797278680448
+      isPrivate: false
+      description: ""
+      sortKey: -1797278536935
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+environments:
+  name: Base Environment
+  meta:
+    id: env_4415b02543ed8d3f90ce3475b9b0fc3c44fd9341
+    created: 1797020826161
+    modified: 1797020826161
+    isPrivate: false
