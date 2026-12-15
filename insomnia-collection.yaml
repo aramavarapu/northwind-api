@@ -126,7 +126,7 @@ collection:
     meta:
       id: req_f96efc2cf2bb4b66a041098a3fb949ad
       created: 1797277739775
-      modified: 1797277871923
+      modified: 1797349018466
       isPrivate: false
       description: ""
       sortKey: -1797277739775
@@ -162,10 +162,82 @@ collection:
     meta:
       id: req_346366573d96466490582afd09776fdc
       created: 1797278536935
-      modified: 1797278680448
+      modified: 1797348882941
       isPrivate: false
       description: ""
       sortKey: -1797278536935
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: "http://localhost:8080/api/suppliers\t"
+    name: Get all suppliers
+    meta:
+      id: req_0b113d6f64df439badae013360fa639d
+      created: 1797348868737
+      modified: 1797348934486
+      isPrivate: false
+      description: ""
+      sortKey: -1797348868737
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers/2
+    name: Get supplier by ID
+    meta:
+      id: req_5b0c20c26aed4488bb296c311cc391ae
+      created: 1797348923595
+      modified: 1797349144776
+      isPrivate: false
+      description: ""
+      sortKey: -1797348923595
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers/999
+    name: Get invalid supplier
+    meta:
+      id: req_f02f9b8554a74e6c821efcc45a755e0f
+      created: 1797349140366
+      modified: 1797349202018
+      isPrivate: false
+      description: ""
+      sortKey: -1797349140366
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: Verify products still work
+    meta:
+      id: req_e02ab777d96848caa535b5eb7841e412
+      created: 1797349195927
+      modified: 1797349244480
+      isPrivate: false
+      description: ""
+      sortKey: -1797349195927
     method: GET
     settings:
       renderRequestBody: true
