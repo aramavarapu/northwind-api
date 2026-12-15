@@ -180,7 +180,7 @@ collection:
     meta:
       id: req_0b113d6f64df439badae013360fa639d
       created: 1797348868737
-      modified: 1797348934486
+      modified: 1797355719416
       isPrivate: false
       description: ""
       sortKey: -1797348868737
@@ -198,7 +198,7 @@ collection:
     meta:
       id: req_5b0c20c26aed4488bb296c311cc391ae
       created: 1797348923595
-      modified: 1797349144776
+      modified: 1797355709220
       isPrivate: false
       description: ""
       sortKey: -1797348923595
@@ -216,7 +216,7 @@ collection:
     meta:
       id: req_f02f9b8554a74e6c821efcc45a755e0f
       created: 1797349140366
-      modified: 1797349202018
+      modified: 1797355751166
       isPrivate: false
       description: ""
       sortKey: -1797349140366
@@ -238,6 +238,96 @@ collection:
       isPrivate: false
       description: ""
       sortKey: -1797349195927
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: GET all products
+    meta:
+      id: req_4d8fa316816d43ef80243d54cb466d94
+      created: 1797355288190
+      modified: 1797355322537
+      isPrivate: false
+      description: ""
+      sortKey: -1797355288190
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/2
+    name: GET product 2
+    meta:
+      id: req_a8c5ee33dba44812932c555925926f06
+      created: 1797355327996
+      modified: 1797355348526
+      isPrivate: false
+      description: ""
+      sortKey: -1797355327996
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/999
+    name: GET product 999
+    meta:
+      id: req_83aeeddcc3d04d2e9228560e130cad7c
+      created: 1797355350599
+      modified: 1797355364363
+      isPrivate: false
+      description: ""
+      sortKey: -1797355350599
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: "http://localhost:8080/api/suppliers\t"
+    name: Get all suppliers
+    meta:
+      id: req_4931d3cd788940dca005673bf3c08fea
+      created: 1797355721268
+      modified: 1797355732522
+      isPrivate: false
+      description: ""
+      sortKey: -1797355721268
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers/999
+    name: Get invalid supplier
+    meta:
+      id: req_d23ab5bcc6b04cf9872b35579c5e649d
+      created: 1797355753841
+      modified: 1797355763175
+      isPrivate: false
+      description: ""
+      sortKey: -1797355753841
     method: GET
     settings:
       renderRequestBody: true
