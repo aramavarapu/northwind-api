@@ -252,7 +252,7 @@ collection:
     meta:
       id: req_4d8fa316816d43ef80243d54cb466d94
       created: 1797355288190
-      modified: 1797355322537
+      modified: 1797364395183
       isPrivate: false
       description: ""
       sortKey: -1797355288190
@@ -324,11 +324,163 @@ collection:
     meta:
       id: req_d23ab5bcc6b04cf9872b35579c5e649d
       created: 1797355753841
-      modified: 1797355763175
+      modified: 1797364272977
       isPrivate: false
       description: ""
       sortKey: -1797355753841
     method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: Create product
+    meta:
+      id: req_7438001bf85e444e8b311e5587b2f3f1
+      created: 1797363289879
+      modified: 1797364271497
+      isPrivate: false
+      description: ""
+      sortKey: -1797363289879
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "productName": "Test Tea",
+          "categoryId": 1,
+          "unitPrice": 18.50,
+          "unitsInStock": 20,
+          "discontinued": 0
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/79
+    name: Get product after restart
+    meta:
+      id: req_c1c90e9c22a54403902d2f6a11e10bf6
+      created: 1797364147917
+      modified: 1797364605565
+      isPrivate: false
+      description: ""
+      sortKey: -1797364147917
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/79
+    name: Update product
+    meta:
+      id: req_dbf3e9563b214816854baba2330b74a4
+      created: 1797364607263
+      modified: 1797364707541
+      isPrivate: false
+      description: ""
+      sortKey: -1797364607263
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "productName": "Test Green Tea",
+          "categoryId": 1,
+          "unitPrice": 21.00,
+          "unitsInStock": 20,
+        	"discontinued": 0
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/999
+    name: Update invalid ID
+    meta:
+      id: req_262f9a4bf6164015a08128d29a88531e
+      created: 1797364726671
+      modified: 1797364757433
+      isPrivate: false
+      description: ""
+      sortKey: -1797364726671
+    method: PUT
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/79
+    name: Delete product
+    meta:
+      id: req_19283ea178044f7fa80fff0d179214af
+      created: 1797364759255
+      modified: 1797364808441
+      isPrivate: false
+      description: ""
+      sortKey: -1797364759255
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/79
+    name: Get deleted product
+    meta:
+      id: req_d1f23917da0a49c385cc09a7f645bf05
+      created: 1797364811056
+      modified: 1797364853333
+      isPrivate: false
+      description: ""
+      sortKey: -1797364811056
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/999
+    name: Delete product with invalid ID
+    meta:
+      id: req_84261b0257ed4bc8915ae4a6d5e87a4a
+      created: 1797364863188
+      modified: 1797364913015
+      isPrivate: false
+      description: ""
+      sortKey: -1797364863188
+    method: DELETE
     settings:
       renderRequestBody: true
       encodeUrl: true

@@ -80,4 +80,12 @@ public class Product {
     public void setUnitPrice(BigDecimal unitPrice) {
         this.unitPrice = unitPrice;
     }
+
+    public Integer getDiscontinued() {
+        return discontinued;
+    }
+
+    public void setDiscontinued(Integer discontinued) {
+        this.discontinued = discontinued;
+    }
 }

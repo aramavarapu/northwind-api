@@ -20,4 +20,22 @@ public class ProductService {
     public Optional<Product> getProductById(int id) {
         return productRepository.findById(id);
     }
+
+    public Product addProduct(Product product) {
+        return productRepository.save(product);
+    }
+
+    public boolean productExists(int id) {
+        return productRepository.existsById(id);
+    }
+
+    public Product updateProduct(int id, Product product) {
+        product.setProductId(id);
+        return productRepository.save(product);
+    }
+
+    public void deleteProduct(int id) {
+        productRepository.deleteById(id);
+    }
+
 }
