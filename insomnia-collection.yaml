@@ -659,6 +659,208 @@ collection:
             send: true
             store: true
           rebuildPath: true
+  - name: Orders
+    meta:
+      id: fld_5ad76d6296ee42b3b7f15bff444bf9ac
+      created: 1797879641361
+      modified: 1797879641361
+      sortKey: -1797879641361
+      description: ""
+    children:
+      - url: http://localhost:8080/api/orders
+        name: Get all orders
+        meta:
+          id: req_5544991a041347a1a00014af8ea14d84
+          created: 1797879644645
+          modified: 1797879731604
+          isPrivate: false
+          description: ""
+          sortKey: -1797879644645
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/10248
+        name: Get order 10248
+        meta:
+          id: req_a736988f2ced47d7ab026d002216633d
+          created: 1797879736548
+          modified: 1797879798950
+          isPrivate: false
+          description: ""
+          sortKey: -1797879736548
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/1
+        name: Get order 1
+        meta:
+          id: req_167968598be14d4ea6f91ce2d1d97c6a
+          created: 1797879802907
+          modified: 1797879823977
+          isPrivate: false
+          description: ""
+          sortKey: -1797879802907
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/customer/ALFKI
+        name: Get orders by customer
+        meta:
+          id: req_5d66e34f1f5a412fb6072c3da3948e29
+          created: 1797879836030
+          modified: 1797879904301
+          isPrivate: false
+          description: ""
+          sortKey: -1797879836030
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/employee/1
+        name: Get orders by employee
+        meta:
+          id: req_7fc5eaef320e45f99a3e65ee3058c048
+          created: 1797879870175
+          modified: 1797879898625
+          isPrivate: false
+          description: ""
+          sortKey: -1797879870175
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders
+        name: Post a new order
+        meta:
+          id: req_9da03506f3fd49088f14ea19bd9da090
+          created: 1797879931719
+          modified: 1797879977236
+          isPrivate: false
+          description: ""
+          sortKey: -1797879931719
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "customerId": "ALFKI",
+                "employeeId": 1,
+                "orderDate": "2026-12-21",
+                "shipVia": 1,
+                "freight": 10.50,
+                "shipName": "Test Order",
+                "shipCity": "Berlin",
+                "shipCountry": "Germany"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/11078
+        name: Update order
+        meta:
+          id: req_090cf489673649b88fec294b0997aaf8
+          created: 1797880008786
+          modified: 1797880064812
+          isPrivate: false
+          description: ""
+          sortKey: -1797880008786
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+                "customerId": "ALFKI",
+                "employeeId": 1,
+                "orderDate": "2026-12-21",
+                "shipVia": 1,
+                "freight": 12.00,
+                "shipName": "Test Order",
+                "shipCity": "Berlin",
+                "shipCountry": "Germany"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/11078
+        name: Delete order
+        meta:
+          id: req_a4f9d6ed87fa457399e80c7fdd80e69b
+          created: 1797880088274
+          modified: 1797880134843
+          isPrivate: false
+          description: ""
+          sortKey: -1797880088274
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/11078
+        name: Get deleted order
+        meta:
+          id: req_9a4c819698fa4368a224355ae6988266
+          created: 1797880138130
+          modified: 1797880171852
+          isPrivate: false
+          description: ""
+          sortKey: -1797880138130
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
 environments:
   name: Base Environment
   meta:
