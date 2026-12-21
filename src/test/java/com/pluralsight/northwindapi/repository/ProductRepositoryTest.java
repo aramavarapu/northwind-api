@@ -1,5 +1,6 @@
 package com.pluralsight.northwindapi.repository;
 import com.pluralsight.northwindapi.model.Product;
+import com.pluralsight.northwindapi.model.Category;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.data.jpa.test.autoconfigure.DataJpaTest;
@@ -12,8 +13,21 @@ public class ProductRepositoryTest {
     @Autowired
     private ProductRepository productRepository;
 
+    @Autowired
+    private CategoryRepository categoryRepository;
+
     @Test
     void findByCategoryId_findsOnlyThatCategory() {
+
+        Category beverages = new Category();
+        beverages.setCategoryId(1);
+        beverages.setCategoryName("Beverages");
+        categoryRepository.save(beverages);
+
+        Category condiments = new Category();
+        condiments.setCategoryId(2);
+        condiments.setCategoryName("Condiments");
+        categoryRepository.save(condiments);
 
         Product product1 = new Product();
         product1.setProductName("Chai");

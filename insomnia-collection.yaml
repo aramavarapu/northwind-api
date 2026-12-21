@@ -566,7 +566,7 @@ collection:
     meta:
       id: req_7d8b81fa52fc430480af454ae7248691
       created: 1797366447490
-      modified: 1797366469967
+      modified: 1797867143524
       isPrivate: false
       description: ""
       sortKey: -1797366447490
@@ -597,6 +597,68 @@ collection:
         send: true
         store: true
       rebuildPath: true
+  - name: "Northwind API Part 6:"
+    meta:
+      id: fld_a4b3c923acc742418a009cefa70daa67
+      created: 1797867173629
+      modified: 1797867173629
+      sortKey: -1797867173629
+      description: ""
+    children:
+      - url: http://localhost:8080/api/products
+        name: Get all products
+        meta:
+          id: req_f5099c7d057544a8ba74b1d45c6a47eb
+          created: 1797867177537
+          modified: 1797867261964
+          isPrivate: false
+          description: ""
+          sortKey: -1797867177537
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/1
+        name: Get product 1
+        meta:
+          id: req_3211e20853394ee6bade7291255fcf01
+          created: 1797870595728
+          modified: 1797870831317
+          isPrivate: false
+          description: ""
+          sortKey: -1797870595728
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/category/2
+        name: New Request
+        meta:
+          id: req_31e3462a52ed46db8982efe3112d3887
+          created: 1797872684420
+          modified: 1797872686821
+          isPrivate: false
+          description: ""
+          sortKey: -1797872684420
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
 environments:
   name: Base Environment
   meta:
