@@ -5,6 +5,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.security.access.prepost.PreAuthorize;
+import com.pluralsight.northwindapi.model.OrderDetail;
 import java.util.List;
 @RestController
 @RequestMapping("/api/orders")
@@ -73,5 +74,15 @@ public class OrderController {
         orderService.deleteOrder(id);
 
         return ResponseEntity.noContent().build();
+    }
+
+    @GetMapping("/{id}/details")
+    public ResponseEntity<List<OrderDetail>> getOrderDetails(@PathVariable int id) {
+
+        if (!orderService.orderExists(id)) {
+            return ResponseEntity.notFound().build();
+        }
+
+        return ResponseEntity.ok(orderService.getOrderDetails(id));
     }
 }
