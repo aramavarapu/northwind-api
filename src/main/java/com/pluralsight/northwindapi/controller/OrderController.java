@@ -6,6 +6,8 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.security.access.prepost.PreAuthorize;
 import com.pluralsight.northwindapi.model.OrderDetail;
+import com.pluralsight.northwindapi.model.OrderRequest;
+import com.pluralsight.northwindapi.exception.InvalidOrderException;
 import java.util.List;
 @RestController
 @RequestMapping("/api/orders")
@@ -84,5 +86,18 @@ public class OrderController {
         }
 
         return ResponseEntity.ok(orderService.getOrderDetails(id));
+    }
+
+    @PostMapping("/with-details")
+    @PreAuthorize("isAuthenticated()")
+    public ResponseEntity<Order> addOrderWithDetails(@RequestBody OrderRequest request) {
+
+        try {
+            Order savedOrder = orderService.addOrderWithDetails(request);
+            return ResponseEntity.status(HttpStatus.CREATED).body(savedOrder);
+
+        } catch (InvalidOrderException e) {
+            return ResponseEntity.badRequest().build();
+        }
     }
 }

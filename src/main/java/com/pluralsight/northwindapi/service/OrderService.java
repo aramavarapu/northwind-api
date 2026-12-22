@@ -4,16 +4,24 @@ import com.pluralsight.northwindapi.repository.OrderRepository;
 import org.springframework.stereotype.Service;
 import com.pluralsight.northwindapi.model.OrderDetail;
 import com.pluralsight.northwindapi.repository.OrderDetailRepository;
+import com.pluralsight.northwindapi.model.OrderItem;
+import com.pluralsight.northwindapi.model.OrderRequest;
+import com.pluralsight.northwindapi.exception.InvalidOrderException;
+import com.pluralsight.northwindapi.repository.ProductRepository;
+import java.time.LocalDate;
+import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 import java.util.Optional;
 @Service
 public class OrderService {
     private final OrderRepository orderRepository;
     private final OrderDetailRepository orderDetailRepository;
+    private final ProductRepository productRepository;
 
-    public OrderService(OrderRepository orderRepository, OrderDetailRepository orderDetailRepository) {
+    public OrderService(OrderRepository orderRepository, OrderDetailRepository orderDetailRepository, ProductRepository productRepository) {
         this.orderRepository = orderRepository;
         this.orderDetailRepository = orderDetailRepository;
+        this.productRepository = productRepository;
     }
 
     public List<Order> getAllOrders() {
@@ -50,5 +58,34 @@ public class OrderService {
 
     public List<OrderDetail> getOrderDetails(int orderId) {
         return orderDetailRepository.findByOrderId(orderId);
+    }
+
+    @Transactional
+    public Order addOrderWithDetails(OrderRequest request) {
+        Order order = new Order();
+        order.setCustomerId(request.getCustomerId());
+        order.setEmployeeId(request.getEmployeeId());
+        order.setOrderDate(LocalDate.now());
+
+        Order savedOrder = orderRepository.save(order);
+
+        for (OrderItem item : request.getItems()) {
+
+            var product = productRepository.findById(item.getProductId());
+
+            if (product.isEmpty()) {
+                throw new InvalidOrderException(
+                        "Product not found with ID: " + item.getProductId()
+                );
+            }
+            OrderDetail detail = new OrderDetail();
+            detail.setOrderId(savedOrder.getOrderId());
+            detail.setProductId(item.getProductId());
+            detail.setUnitPrice(product.get().getUnitPrice());
+            detail.setQuantity(item.getQuantity());
+
+            orderDetailRepository.save(detail);
+        }
+        return savedOrder;
     }
 }
