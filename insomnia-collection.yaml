@@ -1118,6 +1118,329 @@ collection:
             send: true
             store: true
           rebuildPath: true
+  - name: "Northwind API: Part 8"
+    meta:
+      id: fld_557068d5a6a94282bf2d54ebe9ef6888
+      created: 1797967195709
+      modified: 1797967195709
+      sortKey: -1797967195709
+      description: ""
+    children:
+      - url: http://localhost:8080/api/orders/10248/details
+        name: Get order 10248 detail
+        meta:
+          id: req_05cebb1f7c4c46479a7307748092895f
+          created: 1797966662941
+          modified: 1797967205056
+          isPrivate: false
+          description: ""
+          sortKey: -1797967204708
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/1/details
+        name: Get order 1 detail
+        meta:
+          id: req_0274f13061db4cc68322110fe597b10e
+          created: 1797966716720
+          modified: 1797967210562
+          isPrivate: false
+          description: ""
+          sortKey: -1797967204808
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/with-details
+        name: Post order with details
+        meta:
+          id: req_ab711daf03ee46ab8c269d23e01ae25d
+          created: 1797974745372
+          modified: 1797974889053
+          isPrivate: false
+          description: ""
+          sortKey: -1797974745372
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "customerId": "ALFKI",
+              "employeeId": 1,
+              "items": [
+                {
+                  "productId": 1,
+                  "quantity": 2
+                },
+                {
+                  "productId": 2,
+                  "quantity": 1
+                }
+              ]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJST0xFX0FETUlOIiwiaWF0IjoxNzk3OTc0ODAzLCJleHAiOjE3OTgwNjEyMDN9.BkYzyTjKDYKLn2rCjdpCNeDP0PsYwLR6_-s3cLZ9_CtiMO59Zt4gkuOiQAwvVmt2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/11079/details
+        name: Get order 11079 details
+        meta:
+          id: req_dc0b3431cbbc41928c4dcb30cce2dc3e
+          created: 1797974892109
+          modified: 1797975164371
+          isPrivate: false
+          description: ""
+          sortKey: -1797974892109
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/11079
+        name: Delete order 11079
+        meta:
+          id: req_977154bba40242ea9a15e4b463695c4e
+          created: 1797975503334
+          modified: 1797976433948
+          isPrivate: false
+          description: ""
+          sortKey: -1797975503334
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJST0xFX0FETUlOIiwiaWF0IjoxNzk3OTc2MjUzLCJleHAiOjE3OTgwNjI2NTN9.AJQx52WVwltZHgbD6DN9QbIgeskLjYKqARdiLBocUvv_yy-sy80BcOt4Rm5_71rR
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/10248/details
+        name: Get order 10248 details
+        meta:
+          id: req_115467d8be704b91920c2fe9dcda6953
+          created: 1797976529222
+          modified: 1797976581122
+          isPrivate: false
+          description: ""
+          sortKey: -1797976529222
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/1/details
+        name: Get order 1 details
+        meta:
+          id: req_7ceaa45a8db148c0ab667c6ea3c35bda
+          created: 1797976615242
+          modified: 1797976656497
+          isPrivate: false
+          description: ""
+          sortKey: -1797976615242
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/with-details
+        name: Create an order with details
+        meta:
+          id: req_95807b630c764f3ba05298cc26e75842
+          created: 1797976671969
+          modified: 1797976767859
+          isPrivate: false
+          description: ""
+          sortKey: -1797976671969
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "customerId": "ALFKI",
+              "employeeId": 1,
+              "items": [
+                {
+                  "productId": 1,
+                  "quantity": 2
+                },
+                {
+                  "productId": 2,
+                  "quantity": 1
+                }
+              ]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJST0xFX0FETUlOIiwiaWF0IjoxNzk3OTc2MjUzLCJleHAiOjE3OTgwNjI2NTN9.AJQx52WVwltZHgbD6DN9QbIgeskLjYKqARdiLBocUvv_yy-sy80BcOt4Rm5_71rR
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/11082/details
+        name: Get new order's details
+        meta:
+          id: req_81ff4f69636b4ab89a360c951ef241d9
+          created: 1797976842985
+          modified: 1797976873101
+          isPrivate: false
+          description: ""
+          sortKey: -1797976842985
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/with-details
+        name: Post with invalid product ID
+        meta:
+          id: req_09824fd465784c1a947d4832bb020980
+          created: 1797976984397
+          modified: 1797977203925
+          isPrivate: false
+          description: ""
+          sortKey: -1797976984397
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "customerId": "ALFKI",
+              "employeeId": 1,
+              "items": [
+                {
+                  "productId": 1,
+                  "quantity": 2
+                },
+                {
+                  "productId": 9999,
+                  "quantity": 1
+                }
+              ]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJST0xFX0FETUlOIiwiaWF0IjoxNzk3OTc2MjUzLCJleHAiOjE3OTgwNjI2NTN9.AJQx52WVwltZHgbD6DN9QbIgeskLjYKqARdiLBocUvv_yy-sy80BcOt4Rm5_71rR
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/11082
+        name: Delete new order
+        meta:
+          id: req_868a1219e8d6497dbe7d751adf443763
+          created: 1797977286186
+          modified: 1797977384501
+          isPrivate: false
+          description: ""
+          sortKey: -1797977286186
+        method: DELETE
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJST0xFX0FETUlOIiwiaWF0IjoxNzk3OTc2MjUzLCJleHAiOjE3OTgwNjI2NTN9.AJQx52WVwltZHgbD6DN9QbIgeskLjYKqARdiLBocUvv_yy-sy80BcOt4Rm5_71rR
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders/11082/details
+        name: Get deleted order
+        meta:
+          id: req_b68c2ae2a0c648d28903545d47f50717
+          created: 1797977348359
+          modified: 1797977401383
+          isPrivate: false
+          description: ""
+          sortKey: -1797977348359
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders
+        name: Get all orders
+        meta:
+          id: req_11a36233a9d84781867e30d742da4561
+          created: 1797977404112
+          modified: 1797977428906
+          isPrivate: false
+          description: ""
+          sortKey: -1797977404112
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
 environments:
   name: Base Environment
   meta:
