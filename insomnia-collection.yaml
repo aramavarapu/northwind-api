@@ -672,7 +672,7 @@ collection:
         meta:
           id: req_5544991a041347a1a00014af8ea14d84
           created: 1797879644645
-          modified: 1797879731604
+          modified: 1797955086682
           isPrivate: false
           description: ""
           sortKey: -1797879644645
@@ -853,6 +853,263 @@ collection:
           description: ""
           sortKey: -1797880138130
         method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Login
+    meta:
+      id: fld_fbb1319d1e6e43579feb8d013a7cc930
+      created: 1797954616997
+      modified: 1797954616997
+      sortKey: -1797954616997
+      description: ""
+    children:
+      - url: http://localhost:8080/login
+        name: Log in as admin
+        meta:
+          id: req_169f7f851f9b4b92a1cab4f24e0b19ab
+          created: 1797954620256
+          modified: 1797954789014
+          isPrivate: false
+          description: ""
+          sortKey: -1797954620256
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "username": "admin",
+              "password": "password"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/login
+        name: Log in as user
+        meta:
+          id: req_17a3277f23cb4817b5323d565d175c14
+          created: 1797954715234
+          modified: 1797954762679
+          isPrivate: false
+          description: ""
+          sortKey: -1797954715234
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "username": "user",
+              "password": "password"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/orders
+        name: Get all orders
+        meta:
+          id: req_44b96710bce7422392a459fe22d68006
+          created: 1797955080945
+          modified: 1797955097754
+          isPrivate: false
+          description: ""
+          sortKey: -1797955080945
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products
+        name: Post with no token
+        meta:
+          id: req_69b4de5eaa5d45be954f54278fdd822a
+          created: 1797955106018
+          modified: 1797955620650
+          isPrivate: false
+          description: ""
+          sortKey: -1797955106018
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 5.00,
+              "unitsInStock": 10,
+              "discontinued": 0
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products
+        name: Post with the user token
+        meta:
+          id: req_50ab3b5fcac14a7996666fa170056b00
+          created: 1797955163460
+          modified: 1797955926164
+          isPrivate: false
+          description: ""
+          sortKey: -1797955163460
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 5.00,
+              "unitsInStock": 10,
+              "discontinued": 0
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJ1c2VyIiwicm9sZSI6IlJPTEVfVVNFUiIsImlhdCI6MTc5Nzk1NDc2MywiZXhwIjoxNzk4MDQxMTYzfQ.TP4Pxx354_j_kKtp_bfxho5zNgkMXDg995WOrqrSTf3OSy7DSUdERVzmhoY8dc3P
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products
+        name: Post with the admin token
+        meta:
+          id: req_2eff2c511265478c8b63eedc16a41dad
+          created: 1797955312602
+          modified: 1797955602804
+          isPrivate: false
+          description: ""
+          sortKey: -1797955312602
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 5.00,
+              "unitsInStock": 10,
+              "discontinued": 0
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJST0xFX0FETUlOIiwiaWF0IjoxNzk3OTU1NDQyLCJleHAiOjE3OTgwNDE4NDJ9.k5E3tZMVVWFX5uCVaaaXJc8Lq2e2JAH-75guDJsLhCHvlLGp6ECalipZ4UECAYIc
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/80
+        name: Put with the admin token
+        meta:
+          id: req_c84285f9aee54584834d3280a9b09dcf
+          created: 1797955696089
+          modified: 1797955845760
+          isPrivate: false
+          description: ""
+          sortKey: -1797955696089
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 6.00,
+              "unitsInStock": 10,
+              "discontinued": 0
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJST0xFX0FETUlOIiwiaWF0IjoxNzk3OTU1NDQyLCJleHAiOjE3OTgwNDE4NDJ9.k5E3tZMVVWFX5uCVaaaXJc8Lq2e2JAH-75guDJsLhCHvlLGp6ECalipZ4UECAYIc
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/80
+        name: Delete with the user token
+        meta:
+          id: req_87373a48e90048a5bc2c2c23b5310d90
+          created: 1797955854676
+          modified: 1797955956069
+          isPrivate: false
+          description: ""
+          sortKey: -1797955854676
+        method: DELETE
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJ1c2VyIiwicm9sZSI6IlJPTEVfVVNFUiIsImlhdCI6MTc5Nzk1NDc2MywiZXhwIjoxNzk4MDQxMTYzfQ.TP4Pxx354_j_kKtp_bfxho5zNgkMXDg995WOrqrSTf3OSy7DSUdERVzmhoY8dc3P
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/80
+        name: Delete with the admin token
+        meta:
+          id: req_ee1592260ae148a08f80162b1711ee4a
+          created: 1797955976189
+          modified: 1797956001203
+          isPrivate: false
+          description: ""
+          sortKey: -1797955976189
+        method: DELETE
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJST0xFX0FETUlOIiwiaWF0IjoxNzk3OTU1NDQyLCJleHAiOjE3OTgwNDE4NDJ9.k5E3tZMVVWFX5uCVaaaXJc8Lq2e2JAH-75guDJsLhCHvlLGp6ECalipZ4UECAYIc
         settings:
           renderRequestBody: true
           encodeUrl: true
