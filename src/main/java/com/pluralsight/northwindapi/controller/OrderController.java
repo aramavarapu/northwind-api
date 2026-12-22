@@ -4,6 +4,7 @@ import com.pluralsight.northwindapi.service.OrderService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.security.access.prepost.PreAuthorize;
 import java.util.List;
 @RestController
 @RequestMapping("/api/orders")
@@ -39,12 +40,14 @@ public class OrderController {
     }
 
     @PostMapping
+    @PreAuthorize("isAuthenticated()")
     public ResponseEntity<Order> addOrder(@RequestBody Order order) {
         Order created = orderService.addOrder(order);
         return ResponseEntity.status(HttpStatus.CREATED).body(created);
     }
 
     @PutMapping("/{id}")
+    @PreAuthorize("hasRole('ROLE_ADMIN')")
     public ResponseEntity<Order> updateOrder(
             @PathVariable int id,
             @RequestBody Order order) {
@@ -60,6 +63,7 @@ public class OrderController {
     }
 
     @DeleteMapping("/{id}")
+    @PreAuthorize("hasRole('ROLE_ADMIN')")
     public ResponseEntity<Void> deleteOrder(@PathVariable int id) {
 
         if (!orderService.orderExists(id)) {
