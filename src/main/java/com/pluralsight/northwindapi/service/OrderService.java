@@ -40,7 +40,9 @@ public class OrderService {
         return orderRepository.save(order);
     }
 
+    @Transactional
     public void deleteOrder(int id) {
+        orderDetailRepository.deleteByOrderId(id);
         orderRepository.deleteById(id);
     }
 
